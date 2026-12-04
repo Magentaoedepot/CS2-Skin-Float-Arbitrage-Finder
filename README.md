@@ -28,4 +28,4 @@ In addition to standard price arbitrage, the scanner features specialized algori
 Ready to start finding profitable trades? Get the latest version of the application from the official release page:
 
 👉 **[Download CS2-Skin-Float-Arbitrage-Finder from Releases](../../releases)**
-                 
+                  
